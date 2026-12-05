@@ -34,6 +34,7 @@ if (process.env.NODE_ENV !== 'test') {
     }
   });
 }
+app.get('/', (req, res) => res.json({ success: true, message: 'MediSlot API is running. Try /api/health' }));
 
 app.use('/api', routes);
 app.use(notFound);
